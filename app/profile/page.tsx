@@ -85,7 +85,7 @@ export default function ProfilePage() {
             <div className="flex items-center gap-2">
               <div className="w-6 h-6 rounded-md bg-[#D96C4A] flex items-center justify-center">
                 <Image
-                  src="/images/logo-studysync.png"
+                  src="/images/App_logo.png"
                   alt="StudySync"
                   width={14}
                   height={14}
