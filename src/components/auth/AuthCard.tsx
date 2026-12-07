@@ -11,13 +11,11 @@ export default function AuthCard({ onGoogleLogin, onEmailMode }: AuthCardProps) 
     <div className="relative w-full max-w-md bg-white rounded-3xl border border-[#E7E5E4] px-8 pt-12 pb-8 shadow-sm text-center">
       {/* Logo lingkaran menonjol di atas card */}
       <div className="absolute -top-7 left-1/2 -translate-x-1/2 w-14 h-14 rounded-full bg-[#D96C4A] flex items-center justify-center shadow-md">
-          <Image
-            src="/images/app_logo.png"
-            alt="StudySync"
-            width={60}
-            height={60}
-            className="object-contain"
-          />
+<img
+  src="/images/App_logo.png"
+  alt="StudySync"
+  className="w-6 h-6 object-contain"
+/>
       </div>
 
       <h1 className="text-2xl font-bold text-[#3E2723]">

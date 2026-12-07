@@ -24,13 +24,11 @@ export default function Sidebar() {
             href="/"
             className="w-11 h-11 rounded-full bg-[#D96C4A] flex items-center justify-center shadow-sm"
           >
-          <Image
-            src="/images/app_logo.png"
-            alt="StudySync"
-            width={60}
-            height={60}
-            className="object-contain"
-          />
+<img
+  src="/images/App_logo.png"
+  alt="StudySync"
+  className="w-6 h-6 object-contain"
+/>
           </Link>
 
           <nav className="flex flex-col gap-3 mt-2">
